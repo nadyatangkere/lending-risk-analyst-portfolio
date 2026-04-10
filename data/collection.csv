@@ -1,0 +1,6 @@
+"collection_segment","loan_count","exposure_idr_miliar","recovered_idr_miliar","pct_of_portfolio"
+"1. Self-Cure","1244227","299885.92","0.00","55.06"
+"3. Collected - Partial","214739","57448.89","6455.06","9.50"
+"4. Write-Off No Recovery","90598","23512.31","0.00","4.01"
+"5. Active Delinquent","20112","5905.81","0.00","0.89"
+"6. Other","690238","190900.81","0.00","30.54"
